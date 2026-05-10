@@ -1,15 +1,17 @@
-import React, { useState } from 'react';
-import { Shield, Eye, Lock, Users, Globe, Phone, ChevronDown, ChevronUp, Database, AlertCircle, FileText } from 'lucide-react';
+import React from 'react';
+import {
+  Shield,
+  Eye,
+  Lock,
+  Users,
+  Globe,
+  Phone,
+  Database,
+  AlertCircle,
+  FileText
+} from 'lucide-react';
 
 const PrivacyPolicy = () => {
-  const [expandedSections, setExpandedSections] = useState({});
-
-  const toggleSection = (sectionId) => {
-    setExpandedSections(prev => ({
-      ...prev,
-      [sectionId]: !prev[sectionId]
-    }));
-  };
 
   const dataTypes = [
     {
@@ -48,6 +50,7 @@ const PrivacyPolicy = () => {
     { title: "Right to Object", description: "Object to processing in certain situations" },
     { title: "Right to Withdraw Consent", description: "Withdraw consent for data processing at any time" }
   ];
+
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-50 py-12 px-4">
